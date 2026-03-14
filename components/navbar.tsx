@@ -4,8 +4,8 @@ import Logo from '@/app/assets/logo.png'
 
 const navbar = () => {
     return (
-        <div className='fixed   w-full top-8'>
-            <div className='w-10/12 h-20 p-4 m-auto rounded-full bg-white shadow-2xl flex items-center justify-between'>
+        <div className='fixed  z-40 w-full top-8'>
+            <div className='w-10/12 h-20 p-4 m-auto rounded-full bg-white/60 backdrop-blur-md shadow-2xl flex items-center justify-between'>
                 <div className='w-2/12'>
                     <Image src={Logo} className='w-7/12' alt='logo' placeholder='blur'/>
                 </div>
