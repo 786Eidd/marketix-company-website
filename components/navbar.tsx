@@ -29,6 +29,7 @@ const navLinks = [
   { label: "Testimonial", href: "/testimonial" },
   { label: "Teams", href: "/teams" },
   { label: "Course", href: "/course" },
+  { label: "Pricing", href: "/pricing" },
 ]
 
 const Navbar = () => {
