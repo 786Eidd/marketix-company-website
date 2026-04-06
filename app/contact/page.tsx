@@ -252,24 +252,24 @@ export default function page() {
 
       {/* ── Contact Info Cards ── */}
       <section className="py-16 bg-white border-b border-gray-100">
-        <div className="max-w-5xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-5">
           <InfoCard
             index={0}
             icon={<FaMapMarkerAlt size={16} />}
             title="Visit Us"
-            lines={["Chitral District", "Khyber Pakhtunkhwa, Pakistan"]}
+            lines={["Gilgit Baltistan", "Ali Business Complex, 3rd Floor, Office No. 5, Zulfiqarabad, Jutail, Gilgit"]}
           />
           <InfoCard
             index={1}
             icon={<FaPhone size={16} />}
             title="Call Us"
-            lines={["+92 300 0000000", "Mon – Sat, 9am – 6pm"]}
+            lines={["+923172982093", "Mon – Sat, 9am – 6pm"]}
           />
           <InfoCard
             index={2}
             icon={<FaEnvelope size={16} />}
             title="Email Us"
-            lines={["info@hubbeconnect.com", "We reply within 24 hours"]}
+            lines={["markertixinternational@gmail.com", "We reply within 24 hours"]}
           />
         </div>
       </section>
@@ -460,7 +460,7 @@ export default function page() {
             <h2 className="text-4xl font-black text-gray-800 tracking-tight mb-2">
               Visit Our <span className="text-blue-600">Campus</span>
             </h2>
-            <p className="text-gray-500 text-base">Chitral District, Khyber Pakhtunkhwa, Pakistan</p>
+            <p className="text-gray-500 text-base">Ali Business Complex, 3rd Floor, Office No. 5, Zulfiqarabad, Jutail, Gilgit</p>
           </Reveal>
 
           <Reveal delay={100}>
@@ -519,7 +519,7 @@ export default function page() {
             Start Your Digital <span className="text-blue-500">Journey Today</span>
           </h2>
           <p className="text-gray-400 text-lg mb-10">
-            Join 500+ students who are already building in-demand skills and thriving in the digital economy from Chitral.
+            Join 500+ students who are already building in-demand skills and thriving in the digital economy from Gilgit.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

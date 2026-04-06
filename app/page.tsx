@@ -154,10 +154,10 @@ function ServiceCard({ service, index }: {
    Data
 ───────────────────────────────────────── */
 const stats = [
-  { icon: <FaUsers size={20} />, value: "500+", label: "Students Trained" },
+  { icon: <FaUsers size={20} />, value: "500+", label: "Project Done" },
   { icon: <FaStar size={20} />, value: "20+", label: "Courses Offered" },
-  { icon: <FaAward size={20} />, value: "98%", label: "Satisfaction Rate" },
-  { icon: <FaRocket size={20} />, value: "3+", label: "Years Running" },
+  { icon: <FaAward size={20} />, value: "100%", label: "Satisfaction Rate" },
+  { icon: <FaRocket size={20} />, value: "2+", label: "Years Running" },
 ];
 
 const services = [
@@ -243,7 +243,7 @@ export default function Home() {
                 }}
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-blue-600 border border-blue-200 bg-blue-50 px-4 py-2 rounded-full mb-6"
               >
-                <FaStar size={9} /> Chitral&apos;s Leading Digital Hub
+                <FaStar size={9} /> Gilgit&apos;s Leading Digital Hub
               </div>
 
               <h1
@@ -267,7 +267,7 @@ export default function Home() {
                 }}
                 className="text-gray-500 text-base md:text-lg leading-relaxed mb-8 max-w-lg"
               >
-                We are a full-service digital agency in Chitral — specialising in web design, development, and digital marketing that grows brands and transforms careers.
+                We are a full-service digital agency in Gilgit — specialising in web design, development, and digital marketing that grows brands and transforms careers.
               </p>
 
               <div
@@ -303,7 +303,7 @@ export default function Home() {
               className="relative mt-8 lg:mt-0"
             >
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-blue-600/10 border border-gray-100 h-[300px] sm:h-[380px] md:h-[460px]">
-                <Image src={teamImg} alt="Hub Be-Connect team" fill className="object-cover hover:scale-105 transition-transform duration-700" />
+                <Image src={teamImg} alt="Marketix International team" fill className="object-cover hover:scale-105 transition-transform duration-700" />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900/30 to-transparent" />
               </div>
 
@@ -311,8 +311,8 @@ export default function Home() {
               <div className="absolute -bottom-4 -left-4 md:-bottom-5 md:-left-8 hidden sm:flex items-center gap-2 bg-white rounded-2xl shadow-xl border border-gray-100 px-4 py-3">
                 <div className="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white text-xs font-black flex-shrink-0">500+</div>
                 <div>
-                  <p className="text-xs font-black text-gray-800 leading-tight">Students</p>
-                  <p className="text-[10px] text-gray-400">Trained &amp; Placed</p>
+                  <p className="text-xs font-black text-gray-800 leading-tight">Projects Done</p>
+                  <p className="text-[10px] text-gray-400">Completed &amp; Placed</p>
                 </div>
               </div>
 
@@ -321,7 +321,7 @@ export default function Home() {
                 <div className="flex gap-0.5">
                   {[1,2,3,4,5].map(s => <FaStar key={s} size={11} className="text-yellow-400" />)}
                 </div>
-                <p className="text-xs font-black text-gray-800">4.9 Rating</p>
+                <p className="text-xs font-black text-gray-800">5 Rating</p>
               </div>
 
               {/* Accent block */}
@@ -360,13 +360,13 @@ export default function Home() {
                   <FaFileAlt size={11} /> About Our Company
                 </p>
                 <h2 className="text-3xl md:text-5xl font-black text-gray-800 leading-[1.1] tracking-tight mb-6">
-                  Digital Creative Agency<br />
-                  <span className="text-blue-600">in Chitral</span>
+                  Marketix International<br />
+                  <span className="text-blue-600">in Gilgit</span>
                 </h2>
               </Reveal>
               <Reveal delay={100} direction="left">
                 <p className="text-gray-500 leading-relaxed mb-4">
-                  Hub Be-Connect is a dynamic tech start-up based in Chitral, dedicated to equipping individuals and businesses with essential freelancing skills. We offer short courses and diplomas in bookkeeping, graphic design, and more.
+                  Marketix International is a dynamic tech start-up based in Gilgit, dedicated to equipping individuals and businesses with essential freelancing skills. We offer short courses and diplomas in bookkeeping, graphic design, and more.
                 </p>
               </Reveal>
               <Reveal delay={170} direction="left">
@@ -477,7 +477,7 @@ export default function Home() {
         <Reveal className="text-center pt-20 pb-6 px-6">
           <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">Student Reviews</p>
           <h2 className="text-3xl md:text-5xl font-black text-gray-800 tracking-tight">
-            What Our <span className="text-blue-600">Students Say</span>
+            What Our <span className="text-blue-600">Clinet Say</span>
           </h2>
         </Reveal>
         <TestimonialSlider testimonials={testimonials} />
@@ -510,7 +510,7 @@ export default function Home() {
             Ready to <span className="text-blue-500">Get Started?</span>
           </h2>
           <p className="text-gray-400 text-lg mb-10">
-            Join hundreds of students from Chitral who have already transformed their lives with Hub Be-Connect.
+            Join hundreds of students from Gilgit who have already transformed their lives with Marketix International.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

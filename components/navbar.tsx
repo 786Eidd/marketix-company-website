@@ -345,7 +345,7 @@ const Navbar = () => {
           >
             Contact Us <FaArrowRight size={12} />
           </Link>
-          <p className="text-center text-xs text-gray-400 mt-3 font-medium">Hub Be-Connect · Chitral, Pakistan</p>
+          <p className="text-center text-xs text-gray-400 mt-3 font-medium">Marketix International · Gilgit, Pakistan</p>
         </div>
       </div>
     </>

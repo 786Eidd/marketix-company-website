@@ -173,11 +173,11 @@ const faqs = [
   },
   {
     q: "Are courses available online or in-person?",
-    a: "Hub Be-Connect offers both in-person sessions at our Chitral campus and online modules so you can learn at your own pace from anywhere in Pakistan.",
+    a: "Marketix International offers both in-person sessions at our Gilgit campus and online modules so you can learn at your own pace from anywhere in Pakistan.",
   },
   {
     q: "What payment methods are accepted?",
-    a: "We accept bank transfers, EasyPaisa, JazzCash, and cash at our Chitral office. Instalment plans are available — contact us to arrange one.",
+    a: "We accept bank transfers, EasyPaisa, JazzCash, and cash at our Gilgit office. Instalment plans are available — contact us to arrange one.",
   },
   {
     q: "Is there a free trial?",
@@ -185,7 +185,7 @@ const faqs = [
   },
   {
     q: "Do I receive a certificate on completion?",
-    a: "All paid plans include an official Hub Be-Connect completion certificate recognised by our industry partners, suitable for your freelancing portfolio.",
+    a: "All paid plans include an official Marketix International completion certificate recognised by our industry partners, suitable for your freelancing portfolio.",
   },
   {
     q: "What if I miss a live session?",
@@ -519,7 +519,7 @@ export default function PricingPage() {
             Ready to <span className="text-blue-500">Join Us?</span>
           </h2>
           <p className="text-gray-400 text-lg mb-10">
-            Join hundreds of students already building careers in Chitral and beyond. Your digital future starts today.
+            Join hundreds of students already building careers in Gilgit and beyond. Your digital future starts today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

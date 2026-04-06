@@ -33,7 +33,7 @@ const Footer = () => {
 
           {/* Description */}
           <p className="text-gray-300 text-sm leading-relaxed">
-            Hub Be-Connect is a dynamic tech start-up based in Chitral,
+            Marketix International is a dynamic tech start-up based in Gilgit,
             dedicated to equipping individuals and businesses with essential
             freelancing skills. We offer short courses and diplomas in areas
             like bookkeeping and graphic design, empowering professionals to

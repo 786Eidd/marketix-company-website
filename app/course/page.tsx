@@ -135,7 +135,7 @@ const courses: Course[] = [
     level: "Beginner → Advanced",
     badge: "Most Popular",
     description:
-      "The most complete web development program at Hub Be-Connect. Go from zero to a job-ready full stack developer — mastering both frontend interfaces and backend systems.",
+      "The most complete web development program at Marketix International. Go from zero to a job-ready full stack developer — mastering both frontend interfaces and backend systems.",
     icon: <FaLaptopCode size={22} />,
     iconBg: "bg-blue-600",
     accent: "bg-gradient-to-r from-blue-600 to-blue-400",
@@ -495,8 +495,8 @@ export default function CoursesPage() {
         <div className="max-w-4xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
           {[
             { value: "4", label: "Courses Available" },
-            { value: "500+", label: "Students Trained" },
-            { value: "98%", label: "Satisfaction Rate" },
+            { value: "500+", label: "Project Done" },
+            { value: "100%", label: "Satisfaction Rate" },
             { value: "Certificate", label: "On Completion" },
           ].map((s, i) => (
             <Reveal key={i} delay={i * 80} className="flex flex-col items-center text-center">
@@ -548,7 +548,7 @@ export default function CoursesPage() {
       <section className="py-20 bg-gray-50 border-y border-gray-100">
         <div className="max-w-5xl mx-auto px-6">
           <Reveal className="text-center mb-12">
-            <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">Why Hub Be-Connect</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">Why Marketix International</p>
             <h2 className="text-4xl font-black text-gray-800 tracking-tight">
               Learning That <span className="text-blue-600">Actually Works</span>
             </h2>

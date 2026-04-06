@@ -157,10 +157,10 @@ function VMGCard({
    Data
 ───────────────────────────────────────── */
 const stats = [
-  { icon: <FaUsers size={20} />, value: "500+", label: "Students Trained" },
+  { icon: <FaUsers size={20} />, value: "500+", label: "Project Done" },
   { icon: <FaStar size={20} />, value: "20+", label: "Courses Offered" },
-  { icon: <FaRocket size={20} />, value: "98%", label: "Satisfaction Rate" },
-  { icon: <FaMapMarkerAlt size={20} />, value: "3+", label: "Years Running" },
+  { icon: <FaRocket size={20} />, value: "100%", label: "Satisfaction Rate" },
+  { icon: <FaMapMarkerAlt size={20} />, value: "2+", label: "Years Running" },
 ];
 
 const vmgData = [
@@ -169,7 +169,7 @@ const vmgData = [
     title: "Our Vision",
     color: "bg-blue-600",
     points: [
-      "Empower every individual in Chitral with world-class digital skills.",
+      "Empower every individual in Gilgit with world-class digital skills.",
       "Bridge the gap between local talent and global opportunities.",
       "Build a self-sustaining freelance economy in Gilgit-Baltistan.",
       "Make technology education accessible to all, regardless of background.",
@@ -191,10 +191,10 @@ const vmgData = [
     title: "Our Goals",
     color: "bg-blue-500",
     points: [
-      "Train 1,000+ freelancers from Chitral by 2026.",
+      "Train 1,000+ freelancers from Gilgit by 2026.",
       "Launch advanced diploma programs in AI and digital marketing.",
       "Partner with international platforms to create job pipelines.",
-      "Establish Hub Be-Connect as the leading tech hub in the region.",
+      "Establish Marketix International as the leading tech hub in the region.",
     ],
   },
 ];
@@ -214,7 +214,7 @@ export default function AboutPage() {
 
       {/* ── Hero ── */}
       <section className="relative overflow-hidden h-[520px] flex items-center">
-        <Image src={teamImg} alt="About Hub Be-Connect" fill priority className="object-cover" />
+        <Image src={teamImg} alt="About Marketix International" fill priority className="object-cover" />
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-r from-gray-900/95 via-gray-800/75 to-gray-900/55 z-10" />
@@ -236,10 +236,10 @@ export default function AboutPage() {
             <FaStar size={9} /> Who We Are
           </span>
           <h1 className="text-6xl md:text-7xl font-black text-white leading-[1.05] tracking-tight mb-5">
-            About <span className="text-blue-500">Hub Be-Connect</span>
+            About <span className="text-blue-500">Marketix International</span>
           </h1>
           <p className="text-gray-300 text-lg max-w-xl leading-relaxed">
-            A digital creative agency and learning hub rooted in Chitral — empowering the next generation of freelancers and tech professionals.
+            A Marketix International and learning hub rooted in Gilgit — empowering the next generation of freelancers and tech professionals.
           </p>
         </div>
 
@@ -268,13 +268,13 @@ export default function AboutPage() {
               <Reveal direction="left">
                 <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-3">Our Story</p>
                 <h2 className="text-4xl md:text-5xl font-black text-gray-800 tracking-tight mb-6 leading-[1.1]">
-                  Digital Creative Agency<br />
-                  <span className="text-blue-600">in Chitral</span>
+                  Marketix International<br />
+                  <span className="text-blue-600">in Gilgit</span>
                 </h2>
               </Reveal>
               <Reveal delay={100} direction="left">
                 <p className="text-gray-500 leading-relaxed mb-4">
-                  Hub Be-Connect is a start-up tech company in the Chitral District. Standing on the notion of digital skills as an academic initiative, we offer short courses and diploma programs designed to create real-world ready professionals.
+                  Marketix International is a start-up tech company in the Gilgit District. Standing on the notion of digital skills as an academic initiative, we offer short courses and diploma programs designed to create real-world ready professionals.
                 </p>
               </Reveal>
               <Reveal delay={180} direction="left">
@@ -301,14 +301,14 @@ export default function AboutPage() {
             <Reveal direction="right" delay={100}>
               <div className="grid grid-cols-2 gap-4 h-[420px]">
                 <div className="relative rounded-3xl overflow-hidden row-span-2 border border-gray-100 shadow-lg">
-                  <Image src={teamImg} alt="Hub Be-Connect team" fill className="object-cover hover:scale-105 transition-transform duration-500" />
+                  <Image src={teamImg} alt="Marketix International team" fill className="object-cover hover:scale-105 transition-transform duration-500" />
                   <div className="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-gray-900/60 to-transparent" />
                 </div>
                 <div className="relative rounded-3xl overflow-hidden border border-gray-100 shadow-lg">
-                  <Image src={teamImg} alt="Hub Be-Connect campus" fill className="object-cover hover:scale-105 transition-transform duration-500" />
+                  <Image src={teamImg} alt="Marketix International campus" fill className="object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="relative rounded-3xl overflow-hidden border border-gray-100 shadow-lg">
-                  <Image src={teamImg} alt="Hub Be-Connect training" fill className="object-cover hover:scale-105 transition-transform duration-500" />
+                  <Image src={teamImg} alt="Marketix International training" fill className="object-cover hover:scale-105 transition-transform duration-500" />
                   <div className="absolute inset-0 bg-blue-600/20" />
                 </div>
               </div>
@@ -366,16 +366,16 @@ export default function AboutPage() {
             <h2 className="text-4xl font-black text-gray-800 tracking-tight mb-2">
               Visit <span className="text-blue-600">Our Campus</span>
             </h2>
-            <p className="text-gray-500 text-base">Chitral District, Khyber Pakhtunkhwa, Pakistan</p>
+            <p className="text-gray-500 text-base">Ali Business Complex, 3rd Floor, Office No. 5, Zulfiqarabad, Jutail, Gilgit</p>
           </Reveal>
 
           {/* Contact pills */}
           <Reveal delay={100}>
             <div className="flex flex-wrap justify-center gap-4 mb-10">
               {[
-                { icon: <FaMapMarkerAlt size={13} />, text: "Chitral, KPK, Pakistan" },
-                { icon: <FaPhone size={13} />, text: "+92 300 0000000" },
-                { icon: <FaEnvelope size={13} />, text: "info@hubbeconnect.com" },
+                { icon: <FaMapMarkerAlt size={13} />, text: "Gilgit , Pakistan" },
+                { icon: <FaPhone size={13} />, text: "+92 3172982093" },
+                { icon: <FaEnvelope size={13} />, text: "markertixinternational@gmail.com" },
               ].map((c, i) => (
                 <div key={i} className="inline-flex items-center gap-2 bg-blue-50 text-blue-700 border border-blue-100 px-5 py-2.5 rounded-full text-sm font-semibold">
                   {c.icon} {c.text}

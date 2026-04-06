@@ -138,7 +138,7 @@ const testimonials = [
     role: "Graphic Designer",
     course: "Graphic Design Diploma",
     rating: 5,
-    text: "Hub Be-Connect completely transformed my career. Before joining, I had no idea how to use design tools professionally. Within 3 months I landed my first international client on Fiverr. The mentors here are incredibly patient and knowledgeable.",
+    text: "Marketix International completely transformed my career. Before joining, I had no idea how to use design tools professionally. Within 3 months I landed my first international client on Fiverr. The mentors here are incredibly patient and knowledgeable.",
     initials: "AN",
     color: "bg-blue-100 text-blue-700",
     featured: true,
@@ -158,7 +158,7 @@ const testimonials = [
     role: "Social Media Manager",
     course: "Digital Marketing",
     rating: 5,
-    text: "The course structure is practical, not just theoretical. We worked on real client projects from week two. My instructor was always available even after class hours. I highly recommend Hub Be-Connect to anyone in Chitral.",
+    text: "The course structure is practical, not just theoretical. We worked on real client projects from week two. My instructor was always available even after class hours. I highly recommend Marketix International to anyone in Gilgit.",
     initials: "ZB",
     color: "bg-sky-100 text-sky-700",
     featured: false,
@@ -168,7 +168,7 @@ const testimonials = [
     role: "Python Developer",
     course: "Programming Fundamentals",
     rating: 5,
-    text: "Coming from a remote area like Chitral, I never thought I'd be writing code for international clients. Hub Be-Connect proved me wrong. The environment is encouraging and the community keeps you accountable.",
+    text: "Coming from a remote area like Gilgit, I never thought I'd be writing code for international clients. Marketix International proved me wrong. The environment is encouraging and the community keeps you accountable.",
     initials: "FK",
     color: "bg-blue-100 text-blue-700",
     featured: true,
@@ -198,7 +198,7 @@ const testimonials = [
     role: "Remote Accountant",
     course: "Bookkeeping & Accounting",
     rating: 5,
-    text: "As a housewife, I needed flexibility. Hub Be-Connect gave me that — I could attend evening sessions and still manage home. Now I work remotely for a UK-based firm. My family is proud and so am I.",
+    text: "As a housewife, I needed flexibility. Marketix International gave me that — I could attend evening sessions and still manage home. Now I work remotely for a UK-based firm. My family is proud and so am I.",
     initials: "NA",
     color: "bg-blue-100 text-blue-700",
     featured: false,
@@ -208,7 +208,7 @@ const testimonials = [
     role: "Freelance Developer",
     course: "Web Development",
     rating: 5,
-    text: "I had tried online courses before but nothing stuck until I joined Hub Be-Connect. The in-person accountability, the peer group, and the real project work made everything click. Now I'm fully employed remotely.",
+    text: "I had tried online courses before but nothing stuck until I joined Marketix International. The in-person accountability, the peer group, and the real project work made everything click. Now I'm fully employed remotely.",
     initials: "BR",
     color: "bg-indigo-100 text-indigo-700",
     featured: true,
@@ -410,10 +410,10 @@ export default function page() {
             <FaStar size={9} /> Real Stories, Real Impact
           </span>
           <h1 className="text-6xl md:text-7xl font-black text-white leading-[1.05] tracking-tight mb-5">
-            What Our <span className="text-blue-500">Students Say</span>
+            What Our <span className="text-blue-500">Clinet Say</span>
           </h1>
           <p className="text-gray-300 text-lg max-w-xl leading-relaxed">
-            Hundreds of students from Chitral have transformed their careers through Hub Be-Connect. Here are their stories.
+            Hundreds of students from Gilgit have transformed their careers through Marketix International. Here are their stories.
           </p>
         </div>
 
@@ -505,7 +505,7 @@ export default function page() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
             {[
-              { num: "01", title: "Real Results", desc: "Every testimonial represents a genuine career change — from learning to earning, right here in Chitral." },
+              { num: "01", title: "Real Results", desc: "Every testimonial represents a genuine career change — from learning to earning, right here in Gilgit." },
               { num: "02", title: "Peer Community", desc: "Our students don't just learn from instructors — they grow together, supporting each other long after graduation." },
               { num: "03", title: "Proven Methods", desc: "Our curriculum is built on real freelance market data. What we teach, clients actually pay for." },
             ].map((v, i) => (
@@ -531,7 +531,7 @@ export default function page() {
             Ready to Write Your <span className="text-blue-500">Success Story?</span>
           </h2>
           <p className="text-gray-400 text-lg mb-10">
-            Join hundreds of students from Chitral who have already transformed their lives. Your journey starts with one step.
+            Join hundreds of students from Gilgit who have already transformed their lives. Your journey starts with one step.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
