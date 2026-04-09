@@ -343,7 +343,7 @@ export default function page() {
                 <p className="text-sm font-bold text-gray-700 mb-3">Follow Us</p>
                 <div className="flex gap-3">
                   {[
-                    { icon: <FaLinkedinIn size={14} />, href: "#", label: "LinkedIn" },
+                    { icon: <FaLinkedinIn size={14} />, href: "https://www.linkedin.com/company/111419967/admin/dashboard/", label: "LinkedIn" },
                     { icon: <FaTwitter size={14} />, href: "#", label: "Twitter" },
                     { icon: <FaFacebookF size={14} />, href: "#", label: "Facebook" },
                     { icon: <FaInstagram size={14} />, href: "#", label: "Instagram" },

@@ -9,7 +9,7 @@ import { testimonials } from "@/app/data/testimonials";
 import FAQ from "@/components/FAQ";
 import {
   FaFileAlt, FaCheck, FaPaintBrush, FaBook, FaVideo,
-  FaCode, FaLaptop, FaBullhorn, FaArrowRight, FaStar,
+  FaCode, FaLaptop, FaBullhorn, FaArrowRight, FaStar,FaSearch,
   FaUsers, FaAward, FaRocket, FaChevronRight,
 } from "react-icons/fa";
 
@@ -161,36 +161,39 @@ const stats = [
 ];
 
 const services = [
+  
   {
-    id: 1, title: "Graphic Design", href: "/services/graphic-designing",
+    id: 1, title: "Digital Marketing", href: "/services/digital-marketing",
+    description: "Boost your online presence and reach your target audience with effective strategies.",
+    icon: <FaBullhorn size={22} />,
+  },
+  
+  {
+    id: 2, title: "Web Development", href: "/services/web-development",
+    description: "Build responsive and high-performance websites using the latest technologies.",
+    icon: <FaCode size={22} />,
+  },
+  
+  {
+    id: 3, title: "Video Editing", href: "/services/video-editing",
+    description: "We use proven, white-hat SEO strategies to push your website to the top of Google ",
+    icon: <FaVideo size={22} />,
+  }, 
+  {
+    id: 4, title: "Graphic Design", href: "/services/graphic-designing",
     description: "We provide professional graphic design services, crafting visually stunning and impactful designs.",
     icon: <FaPaintBrush size={22} />,
   },
   {
-    id: 2, title: "Bookkeeping", href: "/services/bookkeeping-accounting",
+    id: 5, title: "Bookkeeping", href: "/services/bookkeeping-accounting",
     description: "Accurate bookkeeping solutions to help you manage finances efficiently and stay organized.",
     icon: <FaBook size={22} />,
-  },
+  }, 
   {
-    id: 3, title: "Video Editing", href: "/services/video-editing",
-    description: "Professional video editing services to enhance your content with high-quality visuals.",
-    icon: <FaVideo size={22} />,
-  },
-  {
-    id: 4, title: "Web Development", href: "/services/web-development",
-    description: "Build responsive and high-performance websites using the latest technologies.",
-    icon: <FaCode size={22} />,
-  },
-  {
-    id: 5, title: "UI/UX Design", href: "/services/ui-ux",
-    description: "Design intuitive user interfaces and engaging experiences to delight your users.",
-    icon: <FaLaptop size={22} />,
-  },
-  {
-    id: 6, title: "Digital Marketing", href: "/services/digital-marketing",
-    description: "Boost your online presence and reach your target audience with effective strategies.",
-    icon: <FaBullhorn size={22} />,
-  },
+    id: 6, title: "SEO Optimization", href: "/services/seo-optimization",
+    description: "Accurate bookkeeping solutions to help you manage finances efficiently and stay organized.",
+    icon: <FaSearch size={22} />,
+  }, 
 ];
 
 const checks = [
