@@ -38,8 +38,8 @@ function Reveal({
   const { ref, visible } = useReveal();
   const translate =
     direction === "left" ? "translateX(-28px)" :
-    direction === "right" ? "translateX(28px)" :
-    "translateY(28px)";
+      direction === "right" ? "translateX(28px)" :
+        "translateY(28px)";
   return (
     <div
       ref={ref}
@@ -194,7 +194,8 @@ export default function page() {
   const [form, setForm] = useState({
     name: "", email: "", phone: "", subject: "", message: "",
   });
-  const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [errorMsg, setErrorMsg] = useState<string>("");
   const [selectedService, setSelectedService] = useState<string | null>(null);
 
   const services = [
@@ -202,12 +203,55 @@ export default function page() {
     "AI & Automation", "Digital Marketing", "Mobile Development",
   ];
 
-  const handleSubmit = async (e: FormEvent) => {
-    e.preventDefault();
-    setStatus("sending");
-    await new Promise((r) => setTimeout(r, 2000));
+  /* ── REAL handleSubmit — calls /api/contact ── */
+ const handleSubmit = async (e: FormEvent) => {
+  e.preventDefault();
+  
+  // ─── Client‑side validation (uses same rules as backend) ───
+  if (!form.name.trim() || form.name.length < 2) {
+    setErrorMsg("Name must be at least 2 characters.");
+    setStatus("error");
+    return;
+  }
+  if (!form.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
+    setErrorMsg("Please enter a valid email address.");
+    setStatus("error");
+    return;
+  }
+  if (!form.subject.trim() || form.subject.length < 3) {
+    setErrorMsg("Subject must be at least 3 characters.");
+    setStatus("error");
+    return;
+  }
+  if (!form.message.trim() || form.message.length < 10) {
+    setErrorMsg("Message must be at least 10 characters.");
+    setStatus("error");
+    return;
+  }
+  // phone is optional – no validation needed
+  // service is optional – no validation needed
+  // ──────────────────────────────────────────────────────────
+
+  setStatus("sending");
+  setErrorMsg("");
+
+  try {
+    const res = await fetch("../api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        ...form,
+        ...(selectedService && { service: selectedService }),
+      })
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data?.error ?? "Something went wrong.");
     setStatus("sent");
-  };
+  } catch (err: unknown) {
+    setErrorMsg(err instanceof Error ? err.message : "Network error.");
+    setStatus("error");
+  }
+};
 
   return (
     <main className="min-h-screen bg-white">
@@ -375,14 +419,19 @@ export default function page() {
                       Thank you for reaching out. Our team will get back to you within 24 hours.
                     </p>
                     <button
-                      onClick={() => { setStatus("idle"); setForm({ name: "", email: "", phone: "", subject: "", message: "" }); }}
+                      onClick={() => {
+                        setStatus("idle");
+                        setErrorMsg("");
+                        setForm({ name: "", email: "", phone: "", subject: "", message: "" });
+                        setSelectedService(null);
+                      }}
                       className="mt-4 inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm px-7 py-3 rounded-full transition-all duration-200 hover:shadow-lg hover:shadow-blue-600/30 hover:-translate-y-0.5"
                     >
                       Send Another <FaArrowRight size={11} />
                     </button>
                   </div>
                 ) : (
-                  <form onSubmit={handleSubmit} className="space-y-4">
+                  <form onSubmit={handleSubmit} method="POST" className="space-y-4">
                     <div>
                       <p className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-1">Send a Message</p>
                       <h3 className="text-2xl font-black text-gray-800 tracking-tight mb-5">We'll Reply Within 24hrs</h3>
@@ -414,7 +463,9 @@ export default function page() {
                     {selectedService && (
                       <div className="flex items-center gap-2 bg-blue-50 border border-blue-100 rounded-2xl px-4 py-3">
                         <FaCheckCircle className="text-blue-500 flex-shrink-0" size={13} />
-                        <p className="text-blue-700 text-xs font-semibold">Interested in: <span className="font-black">{selectedService}</span></p>
+                        <p className="text-blue-700 text-xs font-semibold">
+                          Interested in: <span className="font-black">{selectedService}</span>
+                        </p>
                       </div>
                     )}
 
@@ -422,6 +473,24 @@ export default function page() {
                       id="message" label="Your Message" required
                       value={form.message} onChange={(v) => setForm({ ...form, message: v })}
                     />
+
+                    {/* ── Error banner ── */}
+                    {status === "error" && (
+                      <div className="flex items-start gap-3 bg-red-50 border border-red-200 rounded-2xl px-4 py-3">
+                        <span className="text-red-500 mt-0.5 flex-shrink-0">⚠</span>
+                        <div>
+                          <p className="text-red-700 text-xs font-bold mb-0.5">Failed to send</p>
+                          <p className="text-red-600 text-xs leading-relaxed">{errorMsg}</p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setStatus("idle")}
+                          className="ml-auto text-red-400 hover:text-red-600 text-xs font-bold"
+                        >
+                          ✕
+                        </button>
+                      </div>
+                    )}
 
                     <button
                       type="submit"
