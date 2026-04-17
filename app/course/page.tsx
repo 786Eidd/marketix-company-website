@@ -1,17 +1,44 @@
 import type { Metadata } from "next";
-import Course from './course'
+import Course from "./course";
 
 export const metadata: Metadata = {
-  title: "Marketix international | Course",
-  description: "Marketix International is a professional digital services company based in Gilgit, Pakistan, offering high-quality web development, digital marketing, SEO, and automation solutions for businesses worldwide.We help startups, small businesses, and growing brands build a strong online presence through modern website development using React and Next.js, result-driven digital marketing strategies, and advanced SEO techniques that improve search engine rankings and drive organic traffic.Our services include custom website development, e-commerce solutions, search engine optimization (SEO), social media marketing, PPC advertising, graphic design, video editing, AI automation, and CRM setup. Every solution is tailored to meet your business goals—whether it’s generating leads, increasing conversions, or scaling your operations.With a focus on performance, user experience, and measurable results, we deliver fast, scalable, and conversion-focused digital solutions. Our team combines technical expertise with market insights to help businesses grow, compete, and succeed in the digital world.Partner with Marketix International to transform your ideas into powerful digital solutions and take your business to the next level.",
+  title: "Courses",
+  description:
+    "Enroll in professional web development, SEO, and digital marketing courses by Marketix International in Gilgit, Pakistan. Learn practical, industry-ready skills from real experts.",
+  keywords: [
+    "web development course Pakistan",
+    "digital marketing course Gilgit",
+    "SEO course Pakistan",
+    "learn Next.js Pakistan",
+    "React course Gilgit-Baltistan",
+    "online IT courses Pakistan",
+    "freelancing course Pakistan",
+    "graphic design course Gilgit",
+    "social media marketing course Pakistan",
+    "best IT courses Gilgit",
+    "professional training Pakistan",
+    "earn online Pakistan course",
+  ],
+  alternates: { canonical: "/courses" },
+  openGraph: {
+    title: "Digital Skills Courses | Marketix International",
+    description:
+      "Learn web development, SEO, and digital marketing with expert-led courses from Marketix International in Gilgit, Pakistan.",
+    url: "/courses",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Courses | Marketix International",
+    description:
+      "Practical web development, SEO, and digital marketing courses from Marketix International, Gilgit, Pakistan.",
+  },
 };
 
-const page = () => {
+export default function Page() {
   return (
     <div>
-      <Course/>
+      <Course />
     </div>
-  )
+  );
 }
-
-export default page
