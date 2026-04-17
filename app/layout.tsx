@@ -92,11 +92,10 @@ export const metadata: Metadata = {
     // creator: "@yourTwitterHandle", // Add if you have one
   },
 
-  icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon-16x16.png",
-    apple: "/apple-touch-icon.png",
+    icons: {
+    icon: "./favicon.ico",
   },
+
 
   verification: {
     // google: "your-google-verification-code", // 🔁 Add from Google Search Console
