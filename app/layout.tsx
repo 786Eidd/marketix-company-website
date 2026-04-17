@@ -21,7 +21,7 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
-const BASE_URL = "https://www.marketixinternational.com"; // 🔁 Replace with your real domain
+const BASE_URL = "https://marketixinternational.com/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -89,7 +89,7 @@ export const metadata: Metadata = {
     description:
       "Expert web development, SEO, and digital marketing services from Gilgit, Pakistan.",
     images: ["/og-image.jpg"], // 🔁 Same OG image works here
-    // creator: "@yourTwitterHandle", // Add if you have one
+    creator: "@hasnainkushi", // Add if you have one
   },
 
     icons: {
